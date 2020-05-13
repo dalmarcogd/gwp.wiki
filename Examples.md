@@ -1,0 +1,1 @@
+Examples of use **gwp** can be found [here](https://github.com/dalmarcogd/test-go-worker-pool)
